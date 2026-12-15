@@ -25,7 +25,8 @@
 - **macOS**: dmg 를 열고 LMS Dash 를 Applications 폴더로 끌어 놓습니다. Apple 개발자 서명이 없어서 처음 열 때 "확인되지 않은 개발자" 경고가 뜹니다.
   - **시스템 설정 → 개인정보 보호 및 보안** 맨 아래의 **"그래도 열기"** 를 누른 뒤 다시 열면 됩니다 (처음 한 번만).
   - 자동 로그인을 켜면 키체인 접근을 묻는 창이 뜰 수 있어요 → **"항상 허용"**
-- **Android**는 Play 스토어에서 사용하는 Google 계정으로 그룹에 가입하세요. 배포가 시작되면 같은 계정으로 비공개 테스트에 참여해 Google Play에서 설치합니다.
+- **Android**는 Play 스토어에서 사용하는 Google 계정으로 그룹에 가입하세요. 배포가 시작되면 [참여 안내](https://lms.dhthsehths.app/#beta-guide)에서 같은 계정으로 테스트에 참여해 Google Play에서 설치합니다.
+- 기존 APK로 설치한 앱은 서명이 달라 Play에서 곧바로 업데이트되지 않을 수 있습니다. 기기 데이터가 지워질 수 있으니 기존 앱을 먼저 삭제하지 말고 해당 앱의 업데이트 확인 기능을 이용하세요. [Android 앱 업데이트 조건](https://developer.android.com/google/play/app-updates?hl=ko)
 - **iPhone (시험판)**: 앱 스토어에 올리지 않은 앱이라, PC(Windows·Mac)의 [Sideloadly](https://sideloadly.io) 나 [AltStore](https://altstore.io) 로 설치합니다. Sideloadly·AltStore 는 개발자와 무관한 외부 도구이며, 설치는 본인 Apple ID 와 기기 설정(개발자 모드)에 대한 본인 책임으로 진행해요.
   1. iPhone 을 PC 에 연결하고 Sideloadly 에 IPA 파일과 본인 Apple ID 를 넣어 설치합니다.
   2. iPhone 설정 → 일반 → VPN 및 기기 관리에서 내 Apple ID 를 신뢰하고, (iOS 16 이상) 설정 → 개인정보 보호 및 보안 → **개발자 모드**를 켭니다.
