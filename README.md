@@ -10,7 +10,7 @@
 
 ## 다운로드
 
-**[최신 버전 받기 (Releases)](https://github.com/minyj07/LMS-Dash/releases)** — 설치 파일만 있으면 되고, 다른 프로그램은 필요 없습니다.
+**[기기별 다운로드와 Android 비공개 테스트](https://lms.dhthsehths.app/#download)**
 
 | 기기 | 파일 | 설명 |
 | --- | --- | --- |
@@ -18,19 +18,19 @@
 | Windows | `LMSDash-<버전>-portable.exe` | 설치 없이 바로 실행 |
 | macOS (Apple 칩) | `LMSDash-<버전>-mac-arm64.dmg` | Apple 메뉴 → 이 Mac에 관하여에 "칩: Apple M…" 이라고 나오는 맥 (2020년 말 이후 대부분) |
 | macOS (Intel) | `LMSDash-<버전>-mac-x64.dmg` | "프로세서: Intel …" 이라고 나오는 맥 (Apple 칩 맥에서도 실행은 됨) |
-| Android | `LMSDash-<버전>.apk` | `android-v` 로 시작하는 릴리스(모바일)에 있습니다 |
+| Android | Google Play 비공개 테스트 | [테스터 그룹 가입](https://groups.google.com/g/sch-lms-dash-beta/about) 후 홈페이지에서 참여 방법 확인 |
 | iPhone (시험판) | `LMSDash-<버전>-iphone-unsigned.ipa` | 모바일 릴리스에 있습니다. 시험판이라 안 되는 기능이 있을 수 있어요. 아래 설치 방법을 보세요 |
 
 - **Windows**: 코드 서명이 없어서 처음 실행할 때 "Windows의 PC 보호" 창이 뜰 수 있습니다 → **추가 정보 → 실행**
 - **macOS**: dmg 를 열고 LMS Dash 를 Applications 폴더로 끌어 놓습니다. Apple 개발자 서명이 없어서 처음 열 때 "확인되지 않은 개발자" 경고가 뜹니다.
   - **시스템 설정 → 개인정보 보호 및 보안** 맨 아래의 **"그래도 열기"** 를 누른 뒤 다시 열면 됩니다 (처음 한 번만).
   - 자동 로그인을 켜면 키체인 접근을 묻는 창이 뜰 수 있어요 → **"항상 허용"**
-- **Android**: 휴대폰에서 APK 를 받아 열고, "출처를 알 수 없는 앱 설치"를 허용한 뒤 설치합니다.
+- **Android**는 Play 스토어에서 사용하는 Google 계정으로 그룹에 가입하세요. 배포가 시작되면 같은 계정으로 비공개 테스트에 참여해 Google Play에서 설치합니다.
 - **iPhone (시험판)**: 앱 스토어에 올리지 않은 앱이라, PC(Windows·Mac)의 [Sideloadly](https://sideloadly.io) 나 [AltStore](https://altstore.io) 로 설치합니다. Sideloadly·AltStore 는 개발자와 무관한 외부 도구이며, 설치는 본인 Apple ID 와 기기 설정(개발자 모드)에 대한 본인 책임으로 진행해요.
   1. iPhone 을 PC 에 연결하고 Sideloadly 에 IPA 파일과 본인 Apple ID 를 넣어 설치합니다.
   2. iPhone 설정 → 일반 → VPN 및 기기 관리에서 내 Apple ID 를 신뢰하고, (iOS 16 이상) 설정 → 개인정보 보호 및 보안 → **개발자 모드**를 켭니다.
   3. 무료 Apple ID 로 설치한 앱은 **7일마다 다시 설치(서명 갱신)** 해야 합니다. AltStore 는 PC 와 같은 Wi-Fi 에 있으면 자동으로 갱신해 줍니다.
-- 설치한 뒤에는 앱이 알아서 업데이트합니다 (Windows·macOS 는 창을 숨겨 두었거나 자리를 비웠을 때, Android 는 앱을 나갈 때 설치). Android 는 앱의 설정 → 업데이트에서 **설치 허용**을 한 번 켜 두면 확인 창 없이 설치됩니다. iPhone 은 설정 → 업데이트에서 새 버전을 확인해 다시 설치합니다.
+- 설치한 뒤에는 앱이 알아서 업데이트합니다 (Windows·macOS 는 창을 숨겨 두었거나 자리를 비웠을 때, Android Play 버전은 Google Play에서 업데이트). iPhone 은 설정 → 업데이트에서 새 버전을 확인해 다시 설치합니다.
 - 릴리스 페이지의 "Source code" 파일은 GitHub 이 자동으로 붙이는 것으로, 이 안내 문서만 들어 있습니다.
 
 ## 데스크톱 0.13.1부터 지원하는 기능
