@@ -1,7 +1,7 @@
 # LMS Dash — 순천향대 e-class 비공식 대시보드
 
 순천향대 e-class(Canvas LMS + LearningX)의 **마감 임박 과제, 봐야 할 강의 동영상, 공지**를 한눈에 보여주는 앱입니다.
-**Windows · macOS · Android** 앱과 **iPhone 앱(시험판)** 이 있습니다. LearningX 앱이 불편해서 만든 개인 프로젝트이며, 학교 공식 앱이 아닙니다.
+**Windows · macOS · Android · iPhone** 앱이 있습니다. LearningX 앱이 불편해서 만든 개인 프로젝트이며, 학교 공식 앱이 아닙니다.
 
 <p>
 <img src="screenshots/desktop-dashboard.png" width="560" alt="Windows 대시보드">
@@ -19,7 +19,7 @@
 | macOS (Apple 칩) | `LMSDash-<버전>-mac-arm64.dmg` | Apple 메뉴 → 이 Mac에 관하여에 "칩: Apple M…" 이라고 나오는 맥 (2020년 말 이후 대부분) |
 | macOS (Intel) | `LMSDash-<버전>-mac-x64.dmg` | "프로세서: Intel …" 이라고 나오는 맥 (Apple 칩 맥에서도 실행은 됨) |
 | Android | Google Play 비공개 테스트 | [그룹 가입](https://groups.google.com/g/sch-lms-dash-beta/about) → [테스트 참여](https://play.google.com/apps/testing/io.github.minyj07.lmsdash) → [Play 스토어에서 설치](https://play.google.com/store/apps/details?id=io.github.minyj07.lmsdash) |
-| iPhone (시험판) | `LMSDash-<버전>-iphone-unsigned.ipa` | 모바일 릴리스에 있습니다. 시험판이라 안 되는 기능이 있을 수 있어요. 아래 설치 방법을 보세요 |
+| iPhone·iPad | App Store | [App Store에서 설치](https://apps.apple.com/kr/app/lms-dash/id6850060911) — 대한민국, iOS·iPadOS 16.4 이상 |
 
 - **Windows**: 코드 서명이 없어서 처음 실행할 때 "Windows의 PC 보호" 창이 뜰 수 있습니다 → **추가 정보 → 실행**
 - **macOS**: dmg 를 열고 LMS Dash 를 Applications 폴더로 끌어 놓습니다. Apple 개발자 서명이 없어서 처음 열 때 "확인되지 않은 개발자" 경고가 뜹니다.
@@ -27,11 +27,8 @@
   - 자동 로그인을 켜면 키체인 접근을 묻는 창이 뜰 수 있어요 → **"항상 허용"**
 - **Android**는 대한민국에서 비공개 테스트에 참여할 수 있습니다. 휴대폰의 Play 스토어와 같은 Google 계정으로 그룹에 가입하고 테스트 참여 페이지에서 ‘테스터 되기’를 누르세요. 가입 직후 앱이 보이지 않으면 [참여 안내](https://lms.dhthsehths.app/#beta-guide)를 확인하세요.
 - 기존 APK를 계속 쓰려면 앱 안에서 업데이트를 확인하세요. [앱 서명](https://developer.android.com/google/play/app-updates?hl=ko)이 달라 Play 설치가 막히면 같은 계정으로 테스트에 참여해 설치 페이지가 보이는지 확인하고, 필요한 파일과 작성 중인 내용을 따로 저장하세요. 그 뒤 기존 앱을 삭제하고 Play에서 다시 설치할 수 있습니다. 학교에 제출한 기록은 남지만 기기의 로그인 정보·설정과 앱 전용 파일은 사라질 수 있습니다. [전환 안내](https://lms.dhthsehths.app/#faq-apk)
-- **iPhone (시험판)**: 앱 스토어에 올리지 않은 앱이라, PC(Windows·Mac)의 [Sideloadly](https://sideloadly.io) 나 [AltStore](https://altstore.io) 로 설치합니다. Sideloadly·AltStore 는 개발자와 무관한 외부 도구이며, 설치는 본인 Apple ID 와 기기 설정(개발자 모드)에 대한 본인 책임으로 진행해요.
-  1. iPhone 을 PC 에 연결하고 Sideloadly 에 IPA 파일과 본인 Apple ID 를 넣어 설치합니다.
-  2. iPhone 설정 → 일반 → VPN 및 기기 관리에서 내 Apple ID 를 신뢰하고, (iOS 16 이상) 설정 → 개인정보 보호 및 보안 → **개발자 모드**를 켭니다.
-  3. 무료 Apple ID 로 설치한 앱은 **7일마다 다시 설치(서명 갱신)** 해야 합니다. AltStore 는 PC 와 같은 Wi-Fi 에 있으면 자동으로 갱신해 줍니다.
-- 설치한 뒤에는 앱이 알아서 업데이트합니다 (Windows·macOS 는 창을 숨겨 두었거나 자리를 비웠을 때, Android Play 버전은 Google Play에서 업데이트). iPhone 은 설정 → 업데이트에서 새 버전을 확인해 다시 설치합니다.
+- **iPhone·iPad**는 대한민국 [App Store](https://apps.apple.com/kr/app/lms-dash/id6850060911)에서 무료로 설치합니다. PC의 Sideloadly·AltStore로 시험판을 설치해 쓰고 있다면 필요한 파일을 따로 저장한 뒤 시험판을 지우고 App Store에서 설치하세요. 학교에 제출한 기록은 남지만 기기의 로그인 정보·설정과 앱 전용 파일은 사라질 수 있습니다.
+- 설치한 뒤에는 앱이 알아서 업데이트합니다 (Windows·macOS 는 창을 숨겨 두었거나 자리를 비웠을 때, Android Play 버전은 Google Play, iPhone·iPad 는 App Store에서 업데이트).
 - 릴리스 페이지의 "Source code" 파일은 GitHub 이 자동으로 붙이는 것으로, 이 안내 문서만 들어 있습니다.
 
 ## 데스크톱 1.15.0 업데이트
